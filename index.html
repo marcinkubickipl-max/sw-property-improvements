@@ -11,40 +11,60 @@
   <link rel="stylesheet" href="site.css">
   <script src="site.js" defer></script>
 </head>
-<body class="sw">
+<body class="sw sw-home">
   <a class="skip" href="#main">Skip to content</a>
   <header class="sw-header">
-      <a class="sw-brand" href="index.html" aria-label="SW Property Improvements home"><span class="sw-monogram" aria-hidden="true">SW<span>.</span></span><span>Property<br>Improvements</span></a>
+      <a class="sw-brand" href="index.html" aria-label="SW Property Improvements home"><span class="sw-monogram" aria-hidden="true">SW</span><span>Property<br>Improvements</span></a>
       <nav id="site-nav" aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="services.html">Services</a><a href="projects.html">Projects</a><a href="#gallery">Gallery</a><a href="contact.html">Contact</a></nav>
       <div class="header-actions"><a class="button sw-button" href="contact.html">Request a quote</a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span></button></div>
     </header>
   <main id="main">
-    
-<section class="sw-hero">
-  <div class="sw-hero-copy">
-    <p class="sw-place"><span aria-hidden="true"></span> London, Kent & the South East</p>
-    <h1>Well made.<br>Well lived in.</h1>
-    <p>Bespoke carpentry, renovation and storage designed around your home.</p>
-    <div class="sw-hero-actions"><a class="button sw-button" href="contact.html">Request a quote</a><a class="text-link" href="projects.html">Explore projects</a></div>
-  </div>
-  <figure class="sw-hero-photo"><img class="" src="assets/sw-gallery-decking.jpg" alt="Timber decking with a timber balustrade beside a brick wall, leading to a garden gazebo" width="750" height="554" fetchpriority="high"><figcaption>Timber decking · company gallery</figcaption></figure>
-</section>
-<section class="sw-section sw-projects">
-  <div class="sw-section-heading"><h2>Our services.</h2><p>Fitted alcove cupboards, restored timber details and rooms that work better.</p></div>
-  <div class="feature-grid"><article class="feature-card"><img class="" src="assets/sw-gallery-shelving.jpg" alt="White fitted unit with open shelves around a central TV recess" width="750" height="992" loading="lazy"><div><h3>Bespoke carpentry</h3><p>Fitted cupboards, alcove units and shelving built around the shape of the room.</p>
-  <a class="text-link" href="services.html#carpentry">Explore bespoke carpentry</a></div></article><article class="feature-card"><img class="" src="assets/sw-gallery-bifold-doors.jpg" alt="Room with a wooden floor and folding glass doors onto a patio" width="750" height="992" loading="lazy"><div><h3>Renovation & restoration</h3><p>Refresh tired interiors and restore the timber details that give an older house its character.</p>
-  <a class="text-link" href="services.html#renovation">Explore renovation & restoration</a></div></article><article class="feature-card"><img class="" src="assets/sw-gallery-timber-outbuilding.jpg" alt="Timber outbuilding with wide double doors on a timber base" width="750" height="992" loading="lazy"><div><h3>Home & garden storage</h3><p>Turn spare space under the stairs, in the utility room or outside into practical storage.</p>
-  <a class="text-link" href="services.html#storage">Explore home & garden storage</a></div></article></div>
-</section>
-<section class="sw-section sw-services">
-  <img class="" src="assets/sw-gallery-sliding-wardrobe.jpg" alt="Fitted wall of frosted glass sliding doors either side of open white shelving" width="750" height="554" loading="lazy">
-  <div class="sw-service-copy"><h2>Made to fit your home.</h2><p>Make better use of an awkward corner, restore original details or give a room a layout that works for the way you live.</p>
-  <a class="text-link" href="services.html">View all services</a></div>
-</section>
+    <section class="sw-hero">
+      <div class="sw-hero-copy">
+        <h1>Make more of<br>your home.</h1>
+        <div class="sw-hero-intro">
+          <p>Fitted furniture, room renovations and timber work across London, Kent and the South East.</p>
+          <a class="button sw-button" href="contact.html">Request a quote</a>
+        </div>
+      </div>
+      <div class="sw-showcase" role="group" aria-label="Featured projects">
+        <a class="showcase-image showcase-main" href="projects.html#outdoor">
+          <img src="assets/sw-gallery-decking.jpg" alt="Timber decking and balustrade leading to a garden gazebo" width="750" height="554" fetchpriority="high">
+          <span>Garden decking <span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="showcase-image showcase-shelving" href="projects.html#joinery">
+          <img src="assets/sw-gallery-shelving.jpg" alt="White built-in shelving around a recessed space for a television" width="750" height="992">
+          <span>Fitted shelving <span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="showcase-image showcase-doors" href="projects.html#renovation">
+          <img src="assets/sw-gallery-bifold-doors.jpg" alt="Folding glass doors opening onto a garden patio" width="750" height="992">
+          <span>Folding doors <span aria-hidden="true">↗</span></span>
+        </a>
+      </div>
+    </section>
+    <section class="sw-section home-services" aria-labelledby="services-title">
+      <div>
+        <h2 id="services-title">What we can<br>build for you.</h2>
+      </div>
+      <div class="service-links">
+        <a href="services.html#carpentry">
+          <div><h3>Bespoke carpentry</h3><p>Alcove cupboards, wardrobes and shelving fitted to your room.</p></div>
+          <span aria-hidden="true">↗</span>
+        </a>
+        <a href="services.html#renovation">
+          <div><h3>Renovation &amp; restoration</h3><p>Update a room or bring original timber details back into use.</p></div>
+          <span aria-hidden="true">↗</span>
+        </a>
+        <a href="services.html#storage">
+          <div><h3>Home &amp; garden storage</h3><p>Make space under the stairs, in the utility room or out in the garden.</p></div>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
 <section class="sw-section photo-gallery" id="gallery" aria-labelledby="gallery-title">
   <div class="gallery-heading">
-    <h2 id="gallery-title">Project gallery</h2>
-    <a class="text-link" href="projects.html">Explore all projects</a>
+    <h2 id="gallery-title">See the work up close.</h2>
+    <a class="text-link" href="projects.html">View all projects</a>
   </div>
   <div class="gallery-grid">
     <a class="gallery-tile" href="assets/sw-gallery-bifold-doors.jpg" data-photo aria-haspopup="dialog" aria-label="Enlarge: Folding doors to the garden">
@@ -73,10 +93,16 @@
     </a>
   </div>
 </section>
-<section class="sw-section sw-approach"><h2>Tell us what you<br>want to change.</h2><div>
-  <p>A few photos, a postcode and a short description are enough to start the conversation.</p>
-  <a class="button sw-button" href="contact.html">Request a quote</a></div></section>
-
+    <section class="sw-section sw-approach">
+      <h2>Tell us what<br>you’re planning.</h2>
+      <div>
+        <p>Send your postcode and a short description of the work. Photos or rough measurements help if you have them.</p>
+        <div class="action-row">
+          <a class="button sw-button" href="contact.html">Request a quote</a>
+          <a class="text-link" href="tel:+447950349264">07950 349 264</a>
+        </div>
+      </div>
+    </section>
   </main>
   <dialog class="gallery-dialog" id="photo-dialog" aria-label="Project gallery">
     <button type="button" class="dialog-close" data-close-photo aria-label="Close photo" autofocus>×</button>
@@ -91,9 +117,9 @@
     </div>
   </dialog>
   <footer class="sw-footer">
-      <a class="sw-brand" href="index.html" aria-label="SW Property Improvements home"><span class="sw-monogram" aria-hidden="true">SW<span>.</span></span><span>Property<br>Improvements</span></a><div><a href="tel:+447950349264">07950 349 264</a><p>Orpington, Kent</p></div>
+      <a class="sw-brand" href="index.html" aria-label="SW Property Improvements home"><span class="sw-monogram" aria-hidden="true">SW</span><span>Property<br>Improvements</span></a><div><a href="tel:+447950349264">07950 349 264</a><p>Orpington, Kent</p></div>
       <nav aria-label="Footer navigation"><a href="index.html" aria-current="page">Home</a><a href="services.html">Services</a><a href="projects.html">Projects</a><a href="#gallery">Gallery</a><a href="contact.html">Contact</a></nav>
-      <p class="site-credit">Independent site concept · Photos from the <a href="https://swpropertyimprovements.weebly.com/gallery.html" target="_blank" rel="noopener noreferrer">SW Property Improvements gallery</a></p>
+      <p class="site-credit">Independent site concept. Photos from the <a href="https://swpropertyimprovements.weebly.com/gallery.html" target="_blank" rel="noopener noreferrer">SW Property Improvements gallery</a></p>
     </footer>
 </body>
 </html>
