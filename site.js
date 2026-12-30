@@ -30,16 +30,51 @@ filterButtons.forEach((button) => {
 });
 
 const photoDialog = document.querySelector("#photo-dialog");
-document.querySelectorAll("[data-photo]").forEach((button) => {
-  button.addEventListener("click", () => {
-    const source = button.querySelector("img");
-    const image = photoDialog.querySelector("img");
+if (photoDialog && typeof photoDialog.showModal === "function") {
+  const photos = [...document.querySelectorAll("[data-photo]")];
+  const image = photoDialog.querySelector("img");
+  const caption = photoDialog.querySelector("[data-photo-caption]");
+  const position = photoDialog.querySelector("[data-photo-position]");
+  let activePhoto = 0;
+  let opener;
+
+  function showPhoto(index) {
+    activePhoto = (index + photos.length) % photos.length;
+    const source = photos[activePhoto].querySelector("img");
     image.src = source.currentSrc || source.src;
     image.alt = source.alt;
-    photoDialog.showModal();
+    if (caption) {
+      caption.textContent = photos[activePhoto].querySelector(".gallery-caption > span").textContent;
+      position.textContent = `${activePhoto + 1} / ${photos.length}`;
+    }
+  }
+
+  photos.forEach((trigger, index) => {
+    trigger.addEventListener("click", (event) => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      opener = trigger;
+      showPhoto(index);
+      photoDialog.showModal();
+    });
   });
-});
-photoDialog?.querySelector("[data-close-photo]").addEventListener("click", () => photoDialog.close());
+  photoDialog.querySelector("[data-close-photo]").addEventListener("click", () => photoDialog.close());
+  photoDialog.addEventListener("close", () => {
+    if (opener?.isConnected && !photoDialog.open) opener.focus();
+  });
+
+  if (caption) {
+    photoDialog.querySelectorAll("[data-photo-step]").forEach((button) => {
+      button.addEventListener("click", () => showPhoto(activePhoto + Number(button.dataset.photoStep)));
+    });
+    photoDialog.addEventListener("keydown", (event) => {
+      if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+        event.preventDefault();
+        showPhoto(activePhoto + (event.key === "ArrowLeft" ? -1 : 1));
+      }
+    });
+  }
+}
 
 const guestFilter = document.querySelector("[data-guests]");
 guestFilter?.addEventListener("change", () => {
